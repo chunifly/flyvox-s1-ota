@@ -1,0 +1,10 @@
+{
+  "versionCode": 46,
+  "versionName": "3.14.0",
+  "apkUrl": "https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.0/S1AIRecorder_v3.14.0.apk",
+  "fallbackUrl": "https://ghfast.top/https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.0/S1AIRecorder_v3.14.0.apk",
+  "sha256": "b3b1d00437853f64a3ba5d2b4a3229e0913c1c59e5118bdc74eacf8adeb8a9fa",
+  "sizeBytes": 37355390,
+  "changelog": "1. 新增机内在线 OTA 检查与一键静默升级（GitHub Releases + SHA-256 校验）\n2. 新增控制中心顺滑进出动画，移除原厂透明面板叠字按钮\n3. 修复通知监听服务在 Android 8.1 强停后的自动重绑\n4. 正式更名「飞声 OS · S1 版（FlyVox OS）」，启用统一品牌图标",
+  "force": false
+}
