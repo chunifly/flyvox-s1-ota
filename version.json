@@ -1,10 +1,10 @@
 {
-  "versionCode": 46,
-  "versionName": "3.14.0",
-  "apkUrl": "https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.0/S1AIRecorder_v3.14.0.apk",
-  "fallbackUrl": "https://ghfast.top/https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.0/S1AIRecorder_v3.14.0.apk",
-  "sha256": "b3b1d00437853f64a3ba5d2b4a3229e0913c1c59e5118bdc74eacf8adeb8a9fa",
+  "versionCode": 47,
+  "versionName": "3.14.1",
+  "apkUrl": "https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.1/S1AIRecorder_v3.14.1.apk",
+  "fallbackUrl": "https://ghfast.top/https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.1/S1AIRecorder_v3.14.1.apk",
+  "sha256": "3d58ff84b0e3de62e61d65761873b18354d587944495049b5176504b8cc72128",
   "sizeBytes": 37355390,
-  "changelog": "1. 新增机内在线 OTA 检查与一键静默升级（GitHub Releases + SHA-256 校验）\n2. 新增控制中心顺滑进出动画，移除原厂透明面板叠字按钮\n3. 修复通知监听服务在 Android 8.1 强停后的自动重绑\n4. 正式更名「飞声 OS · S1 版（FlyVox OS）」，启用统一品牌图标",
+  "changelog": "1. 修复控制中心移动数据状态读取不准与假成功提示\n2. 为 WLAN/蓝牙/移动数据/飞行模式增加完成回调与多次补刷新\n3. 统一控制中心「实时字幕」按钮，支持待机预热",
   "force": false
 }
