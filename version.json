@@ -1,10 +1,10 @@
 {
-  "versionCode": 47,
-  "versionName": "3.14.1",
-  "apkUrl": "https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.1/S1AIRecorder_v3.14.1.apk",
-  "fallbackUrl": "https://ghfast.top/https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.1/S1AIRecorder_v3.14.1.apk",
-  "sha256": "3d58ff84b0e3de62e61d65761873b18354d587944495049b5176504b8cc72128",
-  "sizeBytes": 37355390,
-  "changelog": "1. 修复控制中心移动数据状态读取不准与假成功提示\n2. 为 WLAN/蓝牙/移动数据/飞行模式增加完成回调与多次补刷新\n3. 统一控制中心「实时字幕」按钮，支持待机预热",
+  "versionCode": 48,
+  "versionName": "3.14.2",
+  "apkUrl": "https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.2/S1AIRecorder_v3.14.2.apk",
+  "fallbackUrl": "https://ghfast.top/https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.2/S1AIRecorder_v3.14.2.apk",
+  "sha256": "e976c8dd19f23a1daabe8a3bb895690e6d8029e164fc8febdffa3b47329349a4",
+  "sizeBytes": 37371774,
+  "changelog": "1. 修复「息屏保持联网」在部分机器未生效（同时关闭 Light/Deep Doze 与 App Standby）\n2. 补充 Root 命令执行结果校验与失败提示\n3. 包含 v3.14.1 控制中心移动数据/WLAN/蓝牙/飞行模式状态修复",
   "force": false
 }
