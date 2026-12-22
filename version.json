@@ -1,10 +1,10 @@
 {
-  "versionCode": 50,
-  "versionName": "3.14.4",
-  "apkUrl": "https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.4/S1AIRecorder_v3.14.4.apk",
-  "fallbackUrl": "https://gh-proxy.com/https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.14.4/S1AIRecorder_v3.14.4.apk",
-  "sha256": "576c008a3df11905ee4b3ff158bd5c2c901ae6e06d811c4ae35f67bf7eb29f0b",
+  "versionCode": 55,
+  "versionName": "3.16.1",
+  "apkUrl": "https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.16.1/S1AIRecorder_v3.16.1.apk",
+  "fallbackUrl": "https://gh-proxy.com/https://github.com/chunifly/flyvox-s1-ota/releases/download/v3.16.1/S1AIRecorder_v3.16.1.apk",
+  "sha256": "c8cd85428061ecd388c53591d6e3d6bf7b8cf52957f1c6e82eb8c3703404df4d",
   "sizeBytes": 37371774,
-  "changelog": "1. OTA 与网页端升级完成后自动重启，彻底根治通知中心「正在连接」\n2. 包含 v3.14.3 四源 OTA 检测与 gh-proxy.com 加速备用源\n3. 包含 v3.14.2 息屏保持联网完整策略与 v3.14.1 控制中心修复",
+  "changelog": "1. 全系统弹窗 100% 统一为暗黑极光风格（含 OTA 下载进度条、长按菜单与自定义按钮多选）\n2. 全工程 Root 命令统一收口至 RootShell（超时保护与防死锁），整体稳定性全面加固\n3. 优化 3.5 寸小屏字号、长按操作引导及 Android 8.1 图标兼容",
   "force": false
 }
